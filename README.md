@@ -1,2 +1,6 @@
 # ml-for-houseprice-prediction
-- Conducted thorough EDA to craft compelling data narratives. Engineer features with a deep understanding of why and how. ✨ Implement a single model with rigorous testing and validation. ✨ Write scalable, defensive, and readable code using design patterns. ✨ Integrate MLOps with tools like ZenML &amp; MLflow for experiment tracking and deployment.
+- Conducted thorough EDA to craft compelling data narratives.
+- Engineered features with a deep understanding of why and how.
+- Implemented a single model with rigorous testing and validation.
+- Wrote scalable, defensive, and readable code using design patterns.
+- Integrated MLOps with tools like ZenML &amp; MLflow for experiment tracking and deployment.
